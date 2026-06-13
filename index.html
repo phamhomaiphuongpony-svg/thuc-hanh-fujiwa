@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cửa Hàng Sản Phẩm Fujiwa</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0056b3;
+        }
+        /* Lưới hiển thị danh sách sản phẩm */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        /* Thẻ của từng sản phẩm */
+        .product-card {
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+            border: 1px solid #eaeaea;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        /* Hình ảnh sản phẩm lấy từ Fujiwa */
+        .product-img {
+            width: 100%;
+            height: 250px;
+            object-fit: contain;
+            background: #fff;
+            padding: 10px;
+        }
+        .product-info {
+            padding: 15px;
+            text-align: center;
+            flex-grow: 1;
+        }
+        .product-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            height: 44px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+        .product-price {
+            font-size: 18px;
+            color: #ff4d4f;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        /* Nút Mua hàng */
+        .btn-add {
+            background: #0056b3;
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 10px;
+            font-size: 15px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .btn-add:hover {
+            background: #004085;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>SẢN PHẨM SỨC KHỎE FUJIWA</h1>
+        
+        <div class="product-grid">
+            <div class="product-card">
+                <img class="product-img" src="https://ionfujiwa.vn/vnt_upload/product/08_2023/thumbs/(600x600)_THUNG_24_CHAI_300ML.jpg" alt="Nước I-on Kiềm Thùng 24 Chai 300ml">
+                <div class="product-info">
+                    <div class="product-title">Nước Uống I-ON Kiềm Cao Cấp Fujiwa - Thùng 24 Chai 300ml</div>
+                    <div class="product-price">132.000 đ</div>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="https://ionfujiwa.vn/vnt_upload/product/09_2024/thumbs/(600x600)_1_Hop_12_tui_Hydro.png" alt="Nước Uống Giàu Hydrogen Cao Cấp">
+                <div class="product-info">
+                    <div class="product-title">Nước Uống Fujiwa Giàu Hydrogen Cao Cấp - Hộp 12 Túi</div>
+                    <div class="product-price">468.000 đ</div>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="https://ionfujiwa.vn/vnt_upload/product/08_2023/thumbs/(600x600)_THUNG_12_CHAI_SUC_MIENG.jpg" alt="Nước Muối Súc Miệng I-ON Fujisalt">
+                <div class="product-info">
+                    <div class="product-title">Nước Muối Súc Miệng I-ON Fujisalt - Thùng 12 Chai</div>
+                    <div class="product-price">300.000 đ</div>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img class="product-img" src="https://ionfujiwa.vn/vnt_upload/product/08_2023/thumbs/(600x600)_HOP_10_CHAI_COLLAGEN.jpg" alt="Nước Uống Đẹp Da Fujiwa Collagen">
+                <div class="product-info">
+                    <div class="product-title">Nước Uống Đẹp Da Fujiwa Collagen - Hộp 10 Chai</div>
+                    <div class="product-price">790.000 đ</div>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
